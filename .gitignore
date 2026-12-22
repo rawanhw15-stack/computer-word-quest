@@ -1,0 +1,9 @@
+# Python
+__pycache__/
+*.pyc
+# Voice model files (large, download separately)
+*.onnx
+voices-*.bin
+clips/
+*.wav
+.DS_Store
