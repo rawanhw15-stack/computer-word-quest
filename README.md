@@ -78,6 +78,3 @@ Any line without a clip falls back to the browser's own voice.
 - Voice clips generated with the [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M) text-to-speech model (Apache 2.0), voice `af_heart`.
 - Font: [Fredoka](https://fonts.google.com/specimen/Fredoka) (SIL Open Font License), loaded from Google Fonts. Without internet, the game uses a system font.
 
-## License
-
-MIT. See `LICENSE`.
